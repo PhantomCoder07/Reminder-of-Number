@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main()
+{
+    int a,b;
+    printf("Enter dividend number: ");
+    scanf("%d",&a);
+    printf("Enter divisor number : ");
+    scanf("%d",&b);
+    printf("Remainder: %d\n",a%b);
+    return 0;
+}
